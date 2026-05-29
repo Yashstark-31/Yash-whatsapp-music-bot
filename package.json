@@ -1,0 +1,20 @@
+{
+  "name": "wa-multi-bot",
+  "version": "3.0.0",
+  "description": "Multi-user WhatsApp Music Bot — Baileys + Telegram + yt-dlp",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.16",
+    "node-telegram-bot-api": "^0.66.0",
+    "pino": "^9.5.0",
+    "qrcode": "^1.5.4",
+    "yt-search": "^2.10.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}
